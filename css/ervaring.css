@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter',sans-serif ;
+    
+ background:
+    radial-gradient(
+      circle at 25% 20%,
+      rgba(190, 130, 255, 0.65),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(130, 40, 255, 0.5),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      #160044,
+      #2F008C,
+      #19004B
+    );
+
+  background-attachment: fixed;
+
+}
+.navigatie ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    font-weight: 600;
+}
+
+.navigatie a{
+    text-decoration: none;
+    color: black;  
+    
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.navigatie a:hover{
+    background-color: #2613FF;
+    color: white;
+}
+
+h1{
+  text-align: center;
+    margin: 50px 0;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+#Snipes{
+   width: 25%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+#KBC{
+   width: 40%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+#VND{
+   width: 25%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+.Snipes{
+  display: flex;
+    align-items: center;
+    gap: 50px;
+    margin: 60px 8%;
+}
+
+.Kbc{
+   display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin: 80px 8%;
+}
+
+.VND{
+   display: flex;
+    align-items: center;
+    gap: 50px;
+    margin: 60px 8%;
+}
+
+.vaardigheden{
+  flex: 1;
+}
+
+.vaardigheden table{
+   width: 50%;
+    border-collapse: collapse;
+}
+
+.vaardigheden th,
+.vaardigheden td{
+  padding: 10px;
+text-align: left;
+border-bottom: 1px solid #ccc;
+}
+
+.vaardigheden th{
+  font-weight: 600;
+}

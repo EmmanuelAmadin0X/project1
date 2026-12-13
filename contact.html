@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/contact.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <title>Contact</title>
+</head>
+<body>
+
+    <nav class ="navigatie">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="ervaring.html">Ervaring</a></li>
+            <li><a href="hobby.html">Intresses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <h1>Contacteer mij</h1>
+    <form class="contact-form">
+        <label for="naam">Naam</label>
+        <input type="text" id="naam" name="naam"
+        placeholder="Vul je naam in" required>
+        <label for="email">E-mailadres</label>
+        <input type="email" id="mail" name="email"
+        placeholder="Vul je e-mail adres in" required>
+        <input type="text" id="onderwerp" name="onderwerp"
+        placeholder="Wat is het onderwerp van je bericht?" required>
+        <label for="bericht">Bericht</label>
+        <textarea name="bericht" id="bericht"
+            rows="8"
+            placeholder="Schrijf hier je bericht..." required></textarea>
+            <button type="submit">Verstuur bericht</button>
+    </form>
+
+    <div class="linkedin">
+        <p>Je kan mij ook vinden op LinkedIn:</p>
+        <a href="www.linkedin.com/in/emmanuel-amadin2">Mijn LinkedIn</a>
+    </div>
+</body>
+</html>

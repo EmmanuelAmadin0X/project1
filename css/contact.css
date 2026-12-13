@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter',sans-serif ;
+    
+ background:
+    radial-gradient(
+      circle at 25% 20%,
+      rgba(190, 130, 255, 0.65),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(130, 40, 255, 0.5),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      #160044,
+      #2F008C,
+      #19004B
+    );
+
+  background-attachment: fixed;
+
+}
+
+.navigatie ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    font-weight: 600;
+}
+
+.navigatie a{
+    text-decoration: none;
+    color: black;  
+    
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.navigatie a:hover{
+    background-color: #2613FF;
+    color: white;
+}
+
+h1{
+  margin-top: 70px;
+  margin-left: 8%;
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+.contact-form{
+  width: 470px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+}
+
+.contact-form label{
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding: 12px;
+  border: 1px solid #2F008C;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.contact-form button{
+padding: auto;
+background-color: blue;
+color: white;
+border: none;
+border-radius: 8px;
+font-size: 16px;
+cursor: pointer;
+}
+.contact-form button:hover{
+  text-decoration: underline;
+}
+
+.linkedin{
+  text-align: center;
+  margin-top: 30px;
+}
+
+.linkedin a{
+  color: #0a66c2;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.linkedin a:hover{
+  text-decoration: underline;
+}
