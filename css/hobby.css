@@ -31,6 +31,19 @@ h1{
     margin: 50px 0;
     font-size: 36px;
     font-weight: 700;
+    color: white;
+}
+
+h2{
+    color: white;
+}
+
+h3{
+    color: white;
+}
+
+p{
+    color: whitesmoke;
 }
 
 #vibes{
@@ -78,6 +91,7 @@ h1{
 
 .crypto-tekst{
     width: 55%;
+    ;
 }
 
 .fitness{
@@ -93,26 +107,59 @@ h1{
     width: 55%;
 }
 
-.navigatie ul{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-    list-style: none;
-    font-weight: 600;
+.navigatie {
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+width: calc(100% - 60px);
+box-sizing: border-box;
+background:transparent;
+padding: 18px 30px;
+margin: 20px 30px;
+border: 1px solid rgba(255, 255, 255, 0.15);
+border-radius: 16px;
+box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
 }
 
-.navigatie a{
-    text-decoration: none;
-    color: black;  
-    
-    padding: 12px 25px;
-    border-radius: 8px;
+.logo {
+color: white;
+font-size: 22px;
+font-weight: bold;
+letter-spacing: 2px;
+white-space: nowrap;
 }
 
-.navigatie a:hover{
-    background-color: #2613FF;
+.navigatie ul {
+display: flex;
+flex-direction: row;
+align-items: center;
+gap: 15px;
+list-style: none;
+margin: 0;
+padding: 0;
+}
+
+.navigatie ul li a {
+display: inline-block;
+color: white;
+text-decoration: none;
+padding: 12px 20px;
+border-radius: 10px;
+transition: all 0.3s ease;
+}
+
+.navigatie ul li a:hover {
+background: #7546ed;
+transform: translateY(-4px);
+box-shadow: 0 6px 18px rgba(117, 70, 237, 0.5);
+}
+
+.navigatie ul li a.active{
+    background: rgba(255, 255, 255, 0.22);
     color: white;
+    border-bottom: 2px solid white;
+    font-weight: bold;
 }
 
 .vibes-tabel{
@@ -132,4 +179,8 @@ border-bottom: 1px solid #ccc;
 
 .vibes-tabel th{
     font-weight: 600;
+    color: white;
+}
+.vibes-tabel td{
+    color: whitesmoke;
 }
